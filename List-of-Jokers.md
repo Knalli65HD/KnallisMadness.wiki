@@ -1,4 +1,3 @@
-(WIP)
 Here is a list of the 7 Jokers the mod adds:
 # Mult Jokers
 ## Thatcher Effect
